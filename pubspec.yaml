@@ -1,0 +1,28 @@
+name: learning_numbers
+description: "A kids number learning game"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.20.0
+  flutter_tts: ^4.2.0
+  audioplayers: ^6.1.0
+  flutter_screenutil: ^5.9.3
+  shared_preferences: ^2.3.0
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
